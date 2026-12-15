@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "title": "Ноутбук ASUS VivoBook 15",
+    "category": "Ноутбуки",
+    "price": 64990,
+    "isAvailable": true,
+    "description": "Универсальный ноутбук для учёбы, работы и повседневных задач.",
+    "image": "💻",
+    "rating": 4.8,
+    "url": "product-laptop"
+  },
+  {
+    "id": 2,
+    "title": "Смартфон Samsung Galaxy",
+    "category": "Смартфоны",
+    "price": 42990,
+    "isAvailable": true,
+    "description": "Современный смартфон с ярким экраном и хорошей камерой.",
+    "image": "📱",
+    "rating": 4.7,
+    "url": "product-phone"
+  },
+  {
+    "id": 3,
+    "title": "Умные часы Smart Watch",
+    "category": "Аксессуары",
+    "price": 12990,
+    "isAvailable": true,
+    "description": "Умные часы для отслеживания активности и уведомлений.",
+    "image": "⌚",
+    "rating": 4.5,
+    "url": "product-watch"
+  },
+  {
+    "id": 4,
+    "title": "Наушники беспроводные",
+    "category": "Аксессуары",
+    "price": 8990,
+    "isAvailable": true,
+    "description": "Беспроводные наушники для музыки, общения и поездок.",
+    "image": "🎧",
+    "rating": 4.5
+  },
+  {
+    "id": 5,
+    "title": "Планшет для учёбы",
+    "category": "Планшеты",
+    "price": 32990,
+    "isAvailable": true,
+    "description": "Лёгкий планшет для чтения, заметок, видео и учёбы.",
+    "image": "📲",
+    "rating": 4.4
+  },
+  {
+    "id": 6,
+    "title": "Монитор 27 дюймов",
+    "category": "Мониторы",
+    "price": 24990,
+    "isAvailable": false,
+    "description": "Монитор с детализированным изображением для работы и развлечений.",
+    "image": "🖥️",
+    "rating": 4.6
+  },
+  {
+    "id": 7,
+    "title": "Клавиатура механическая",
+    "category": "Аксессуары",
+    "price": 5990,
+    "isAvailable": true,
+    "description": "Компактная механическая клавиатура с удобным ходом клавиш.",
+    "image": "⌨️",
+    "rating": 4.3
+  },
+  {
+    "id": 8,
+    "title": "Мышь беспроводная",
+    "category": "Аксессуары",
+    "price": 2990,
+    "isAvailable": true,
+    "description": "Удобная беспроводная мышь для повседневной работы.",
+    "image": "🖱️",
+    "rating": 4.2
+  }
+]
